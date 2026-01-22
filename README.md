@@ -128,4 +128,4 @@ appointment_system/
 
 ## 👨‍💻 Author
 
-**Utkarsh Agarwaal** DevOPS Intern @HasedIN Technologies
+**Utkarsh Agarwaal** DevOPS Intern @HashedIN Technologies
